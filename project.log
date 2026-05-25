@@ -1,0 +1,6 @@
+2026-05-26 00:29:22,899 - Project started
+2026-05-26 00:32:46,551 - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=4200): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/8588a1a30456343a4e5442d4a79abc0b
+2026-05-26 00:32:50,686 - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=4200): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/8588a1a30456343a4e5442d4a79abc0b
+2026-05-26 00:32:54,823 - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=4200): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/8588a1a30456343a4e5442d4a79abc0b
+2026-05-26 00:32:58,908 - Scraping completed
+2026-05-26 00:32:58,964 - Dataset saved with 320 records
